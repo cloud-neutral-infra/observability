@@ -192,3 +192,10 @@ python3 -m unittest discover -s tests -p test_standalone_installers.py -v
   <strong>安全 · 开放 · 可观测 · 可审计</strong><br/>
   <sub>Secure · Open · Observable · Auditable</sub>
 </p>
+
+## License
+
+`Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+- Primary license: [Apache-2.0](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Cloud Neutral Infra original works and modifications only while preserving upstream/third-party notices).
